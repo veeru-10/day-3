@@ -1,0 +1,54 @@
+* {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+h1{
+  text-align: center;
+  background-color: hsla(240, 76%, 26%, 0.344);
+  margin-bottom: 1rem;
+  padding: 1rem;
+}
+input, button{
+  margin: 0 auto;
+  padding: 1% 2%;
+  width: 60%;
+  display: block;
+}
+input {
+  padding: 1rem 2px;
+  font-size: 1rem;
+  opacity: 0.7;
+}
+button{
+  margin-top: 1rem;
+  font-size: larger;
+  background-color: hsl(271, 76%, 53%);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.profile-div {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  text-align: center;
+  margin: 1rem;
+  padding: 1rem;
+  box-shadow: 2px 2px 5px gray;
+}
+
+.img-rofile{
+  border-radius: 50%;
+}
+.userTitle{
+  font-size: 2rem;
+  color: rgb(112, 42, 177);
+}
+.heading {
+  color: hsla(240, 76%, 26%, 0.801);;
+}
+.profile-url {
+  text-decoration: none;
+  cursor: pointer;
+}
